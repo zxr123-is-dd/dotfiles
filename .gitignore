@@ -1,0 +1,11 @@
+elpa/
+network-stream-visiting/
+auto-save-list/
+org-persist/
+
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+
+var/
